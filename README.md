@@ -1,21 +1,21 @@
-# Dancing Rat
+# 춤추는 쥐
 
-Windows desktop overlay that plays `rat-dance.gif` on a transparent background.
+`rat-dance.gif`를 투명 배경으로 재생하는 Windows 데스크톱 오버레이 프로그램입니다.
 
-## Behavior
+## 동작
 
-- Plays the embedded GIF at 2 FPS by default.
-- Advances one GIF frame on every keyboard keydown event, so faster typing makes the animation faster.
-- Has no normal window border and does not appear in the taskbar.
-- Drag the rat with the left mouse button to move it.
-- Right-click the rat to change scale or exit.
+- 기본적으로 내장된 GIF를 2 FPS로 재생합니다.
+- 키보드를 누를 때마다 GIF가 한 프레임씩 넘어가므로, 타이핑이 빠를수록 애니메이션도 빨라집니다.
+- 일반 창 테두리가 없고 작업 표시줄에도 나타나지 않습니다.
+- 쥐를 마우스 왼쪽 버튼으로 드래그하면 위치를 옮길 수 있습니다.
+- 쥐를 오른쪽 클릭하면 확대/축소 또는 종료 메뉴가 열립니다.
 
-## Build On Windows
+## Windows에서 빌드하기
 
-No SDK is required on this machine. Use the Windows .NET Framework compiler:
+이 프로젝트는 별도 SDK 없이 Windows에 포함된 .NET Framework 컴파일러로 빌드합니다.
 
 ```powershell
 .\scripts\publish-win-x64.ps1
 ```
 
-The generated `publish\DancingRat.exe` is the file to give to users. It relies only on the .NET Framework that is included with normal Windows 10/11 installations.
+생성된 `publish\DancingRat.exe`를 사용자에게 전달하면 됩니다. 일반적인 Windows 10/11에 포함된 .NET Framework만 사용하므로 별도 설치가 필요 없습니다.

@@ -173,7 +173,7 @@ namespace DancingRat
 
             menu.Items.Add(new ToolStripSeparator());
 
-            ToolStripMenuItem exitItem = new ToolStripMenuItem("Exit");
+            ToolStripMenuItem exitItem = new ToolStripMenuItem("종료");
             exitItem.Click += delegate { Close(); };
             menu.Items.Add(exitItem);
 
